@@ -1,0 +1,55 @@
+/* KIEL LORAINE PORTFOLIO — SHARED STYLESHEET */
+:root{--burgundy:#542936;--wine:#75404e;--rose:#a65c6c;--cream:#faf5f2;--blush:#f3e1df;--text:#49252f;--muted:#806a6c}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Georgia,"Times New Roman",serif;background:var(--cream);color:var(--text);line-height:1.7}
+.navbar{background:var(--burgundy);padding:16px 6%;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+.logo{font-size:30px;font-weight:bold;color:#fff0e9;text-decoration:none}
+.navbar nav{display:flex;justify-content:center;flex-wrap:wrap;gap:5px 15px}
+.navbar nav a{color:#fff;text-decoration:none;font:14px Arial,sans-serif;padding:7px 2px;transition:.2s}
+.navbar nav a:hover{color:#f0b9c3}
+.hero{min-height:550px;padding:70px 10%;display:flex;align-items:center;justify-content:space-between;gap:45px;background:linear-gradient(120deg,#f3dedb,#fffaf7)}
+.hero-text{max-width:600px}.eyebrow{color:var(--rose);font: bold 11px Arial,sans-serif;letter-spacing:3px;margin-bottom:14px}
+h1{font-size:clamp(36px,5vw,58px);line-height:1.15;margin-bottom:16px}
+h1 span{color:var(--rose)}h2{font-size:32px;margin-bottom:18px}h3{line-height:1.35}
+.hero h2{font-size:21px}.hero-text>p:not(.eyebrow){margin-bottom:25px}
+.button{display:inline-block;background:var(--wine);color:white;text-decoration:none;padding:11px 24px;border-radius:30px;transition:.2s}
+.button:hover{background:var(--rose);transform:translateY(-2px)}
+.hero-photo img{width:290px;height:360px;object-fit:cover;border:8px solid white;border-radius:150px 150px 20px 20px;box-shadow:0 8px 25px #50283220}
+.section{padding:75px 10%;text-align:center}.about>p:last-child{max-width:800px;margin:auto}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;margin-top:30px}
+.cards.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.card{display:block;background:white;padding:26px;border-radius:13px;color:var(--text);text-decoration:none;box-shadow:0 4px 16px #46232d10;transition:.25s}
+.card:hover{transform:translateY(-5px);box-shadow:0 8px 22px #46232d18}
+.card h3{color:var(--rose);margin-bottom:10px}.link-card{min-height:140px}
+.footer,.site-footer{background:var(--burgundy);color:white;text-align:center;padding:48px 20px 25px}
+.footer h2,.site-footer h2{font-size:24px}.footer p{margin:7px}.footer a{color:#f1bbc3}.footer small,.site-footer small{display:block;margin-top:28px;color:#e4cbd0;font:12px Arial,sans-serif}
+.muted{font-size:12px;color:#e4cbd0}
+.page-hero{text-align:center;padding:75px 8%;background:linear-gradient(120deg,#f3dedb,#fffaf7)}
+.page-hero h1{font-size:clamp(34px,5vw,48px);color:var(--burgundy)}
+.page-hero>p:last-child{max-width:680px;margin:auto}
+.page-content{padding:60px 10%;max-width:1150px;margin:auto}
+.section-heading{text-align:center;margin-bottom:35px}.section-heading h2{margin-bottom:8px}
+.section-gap{margin-top:80px}
+.timeline{max-width:780px;margin:auto;border-left:2px solid #d5a4aa;padding-left:30px}
+.timeline-item{position:relative;margin-bottom:27px}
+.timeline-item:before{content:"";position:absolute;left:-38px;top:34px;width:13px;height:13px;background:var(--rose);border:4px solid var(--cream);border-radius:50%}
+.date{display:block;color:var(--rose);font:bold 13px Arial,sans-serif;margin:0 0 8px}
+.timeline-card{background:white;border-radius:12px;padding:22px;box-shadow:0 4px 15px #46232d10}
+.timeline-card h3{color:var(--burgundy)}.timeline-card p{color:var(--muted)}
+.tag{display:inline-block;font:bold 10px Arial,sans-serif;letter-spacing:1px;padding:5px 11px;border-radius:20px;margin-top:10px}
+.tag.current{background:#e8f0e5;color:#466a47}.tag.former{background:#f4e5e7;color:#985465}
+.achievement-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.achievement-card ul{padding-left:20px;margin-top:15px}.achievement-card li{margin:8px 0;color:#70595d}
+.participation-list{max-width:850px;margin:auto}
+.participation-card{display:flex;align-items:flex-start;gap:22px;background:white;padding:23px;margin-bottom:16px;border-radius:12px;box-shadow:0 4px 15px #46232d0d;transition:.2s}
+.participation-card:hover{transform:translateX(5px)}
+.number{font:bold 25px Georgia,serif;color:#c58c96;min-width:42px}
+.participation-card h3{color:var(--burgundy);margin-bottom:5px}.participation-card p{color:var(--muted);font-size:14px}
+.gallery-grid{columns:3;column-gap:20px}
+.gallery-item{display:inline-block;width:100%;break-inside:avoid;margin:0 0 20px;background:white;padding:9px;border-radius:12px;box-shadow:0 4px 15px #46232d12;transition:.2s}
+.gallery-item:hover{transform:translateY(-5px)}
+.gallery-item img{display:block;width:100%;height:auto;min-height:170px;object-fit:cover;border-radius:8px}
+.gallery-item figcaption{text-align:center;padding:12px 5px 7px;color:var(--wine);font-style:italic;font-size:14px}
+@media(max-width:760px){.navbar{justify-content:center}.navbar nav{gap:4px 12px}.hero{flex-direction:column-reverse;text-align:center;padding:55px 7%}.hero-photo img{width:230px;height:285px}.section,.page-content{padding:50px 7%}.cards.three,.achievement-grid{grid-template-columns:1fr}.gallery-grid{columns:2}}
+@media(max-width:430px){.gallery-grid{columns:1}.participation-card{gap:12px;padding:18px}.number{min-width:30px;font-size:21px}}
